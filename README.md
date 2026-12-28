@@ -15,7 +15,6 @@
 - Full Stack Developer with 3+ years of experience building and scaling modern web applications.
 - I work across the stack: **React / Next.js / TypeScript** on the frontend and **Node.js / NestJS / PostgreSQL** on the backend.
 - Experienced in real-time systems, geospatial features (PostGIS), SEO, and Web Accessibility (WCAG 2.1 AA).
-- Most of my professional and freelance work lives in private repositories (freelancing is my second part-time job).
 - Based in Alexandria, Egypt.
 
 ### Tech Stack
