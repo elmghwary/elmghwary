@@ -57,14 +57,6 @@
   <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
 </p>
 
-### Featured Public Projects
-
-- **[open-tarteel](https://github.com/elmghwary/open-tarteel)** - Open-source Quran audio streaming app (TypeScript) with UI/UX and player improvements.
-- **[quran-search-engine](https://github.com/elmghwary/quran-search-engine)** - Quran search engine project (Python).
-- **[emaily](https://github.com/elmghwary/emaily)** - Feedback/Survey app built with TypeScript.
-- **[world-wise](https://github.com/elmghwary/world-wise)** - React app for tracking visited cities on a map.
-- **[Nexter](https://github.com/elmghwary/Nexter)** - Responsive real-estate landing page built with advanced CSS/SASS Grid.
-
 ### GitHub Stats
 
 <p align="center">
